@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "fooddash",
+    "slug": "fooddash-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFF4EF"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.freeland.fooddash"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF4EF"
+      },
+      "package": "com.freeland.fooddash"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "sdkVersion": "52.0.0"
+  }
+}
